@@ -135,13 +135,11 @@ The NSL-KDD dataset consists primarily of **independent tabular network records*
 
 ---
 
-## 👤 Author & Course Details
+## 👤 Authors & Academic Context
 
-* **Author:** Motei Shaban
-* **Course:** Deep Machine Learning
-* **Date:** May 21, 2026
-* **Academic Institution:** Blekinge Institute of Technology (BTH)
+* **Motei Shaban** – *Software Engineer | System Architect | AI Engineer* 
 
+* **Institution:** Blekinge Institute of Technology (BTH), Sweden – Master's Program in AI & ML
 ---
 
 ## 📄 References & Citations
